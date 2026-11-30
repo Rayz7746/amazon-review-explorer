@@ -1,0 +1,258 @@
+{
+  "training_documents": 29910,
+  "vocabulary_size": 5411,
+  "matched_dominant_topic_fraction": 0.7884988298228017,
+  "max_abs_training_weight_difference": 0.8555045815086961,
+  "topics_by_model_id": [
+    {
+      "saved_id": 0,
+      "label": "Computer Software & Systems",
+      "top_words": [
+        "use",
+        "not",
+        "camera",
+        "windows",
+        "drive",
+        "software",
+        "video",
+        "system",
+        "no",
+        "computer"
+      ],
+      "top_word_overlap": 8,
+      "training_weight_correlation": 0.8515358507533732,
+      "correlation_margin": 0.7824464604630538
+    },
+    {
+      "saved_id": 1,
+      "label": "Games & Entertainment",
+      "top_words": [
+        "game",
+        "fun",
+        "play",
+        "love",
+        "good",
+        "app",
+        "great",
+        "like",
+        "time",
+        "games"
+      ],
+      "top_word_overlap": 10,
+      "training_weight_correlation": 0.9590922656656254,
+      "correlation_margin": 0.994158150406503
+    },
+    {
+      "saved_id": 2,
+      "label": "Product Durability & Failure",
+      "top_words": [
+        "months",
+        "working",
+        "worked",
+        "first",
+        "year",
+        "bought",
+        "last",
+        "stopped",
+        "not",
+        "broke"
+      ],
+      "top_word_overlap": 9,
+      "training_weight_correlation": 0.8840748534624996,
+      "correlation_margin": 0.8927428938715639
+    },
+    {
+      "saved_id": 3,
+      "label": "Audio Quality",
+      "top_words": [
+        "sound",
+        "quality",
+        "good",
+        "headphones",
+        "great",
+        "music",
+        "ear",
+        "speakers",
+        "speaker",
+        "phone"
+      ],
+      "top_word_overlap": 9,
+      "training_weight_correlation": 0.9033925481262476,
+      "correlation_margin": 0.902188871588918
+    },
+    {
+      "saved_id": 4,
+      "label": "General Opinions",
+      "top_words": [
+        "not",
+        "it's",
+        "like",
+        "don't",
+        "good",
+        "i'm",
+        "really",
+        "better",
+        "much",
+        "ok"
+      ],
+      "top_word_overlap": 9,
+      "training_weight_correlation": 0.8019185184652063,
+      "correlation_margin": 0.8019864941345707
+    },
+    {
+      "saved_id": 5,
+      "label": "Product Fit & Construction",
+      "top_words": [
+        "not",
+        "off",
+        "case",
+        "top",
+        "plastic",
+        "put",
+        "fit",
+        "back",
+        "side",
+        "together"
+      ],
+      "top_word_overlap": 9,
+      "training_weight_correlation": 0.8511074611407454,
+      "correlation_margin": 0.8494282592669017
+    },
+    {
+      "saved_id": 6,
+      "label": "Software Issues",
+      "top_words": [
+        "not",
+        "app",
+        "no",
+        "update",
+        "version",
+        "work",
+        "time",
+        "amazon",
+        "support",
+        "kindle"
+      ],
+      "top_word_overlap": 9,
+      "training_weight_correlation": 0.8298868405433565,
+      "correlation_margin": 0.7079889360486039
+    },
+    {
+      "saved_id": 7,
+      "label": "Positive Feedback",
+      "top_words": [
+        "great",
+        "good",
+        "nice",
+        "love",
+        "easy",
+        "not",
+        "quality",
+        "well",
+        "price",
+        "perfect"
+      ],
+      "top_word_overlap": 9,
+      "training_weight_correlation": 0.907855532507935,
+      "correlation_margin": 0.8997803411839395
+    },
+    {
+      "saved_id": 8,
+      "label": "Battery & Device Functionality",
+      "top_words": [
+        "battery",
+        "off",
+        "not",
+        "time",
+        "work",
+        "button",
+        "doesn't",
+        "light",
+        "good",
+        "works"
+      ],
+      "top_word_overlap": 8,
+      "training_weight_correlation": 0.7292593264954479,
+      "correlation_margin": 0.7067416281943676
+    },
+    {
+      "saved_id": 9,
+      "label": "Product Complaints & Returns",
+      "top_words": [
+        "not",
+        "product",
+        "work",
+        "money",
+        "item",
+        "box",
+        "didn't",
+        "return",
+        "buy",
+        "waste"
+      ],
+      "top_word_overlap": 9,
+      "training_weight_correlation": 0.879167919707162,
+      "correlation_margin": 0.8974463797253611
+    },
+    {
+      "saved_id": 10,
+      "label": "Device Accessories",
+      "top_words": [
+        "works",
+        "case",
+        "usb",
+        "screen",
+        "cable",
+        "great",
+        "work",
+        "laptop",
+        "not",
+        "keyboard"
+      ],
+      "top_word_overlap": 10,
+      "training_weight_correlation": 0.8486656465918049,
+      "correlation_margin": 0.8362512718033411
+    },
+    {
+      "saved_id": 11,
+      "label": "Kitchenware & Drinkware",
+      "top_words": [
+        "use",
+        "not",
+        "water",
+        "great",
+        "coffee",
+        "clean",
+        "hot",
+        "lid",
+        "easy",
+        "well"
+      ],
+      "top_word_overlap": 9,
+      "training_weight_correlation": 0.9341861111084566,
+      "correlation_margin": 0.9434184624095978
+    },
+    {
+      "saved_id": 12,
+      "label": "TV & Streaming",
+      "top_words": [
+        "tv",
+        "app",
+        "no",
+        "watch",
+        "not",
+        "fire",
+        "cable",
+        "router",
+        "shows",
+        "kindle"
+      ],
+      "top_word_overlap": 9,
+      "training_weight_correlation": 0.9110857646689448,
+      "correlation_margin": 0.8578994456800773
+    }
+  ],
+  "source": "refit from original project workflow",
+  "tomotopy_version": "0.14.0",
+  "artifact_sha256": "8cb0e024561d040b9d32d89735b7214fb61ded94f355a8726fbece5650d95f41"
+}
